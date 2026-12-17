@@ -72,7 +72,7 @@
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.34.0",
     "xss-clean": "^0.1.4",
-    "zod": "^3.25.61"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node-cron": "^3.0.11",
