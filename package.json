@@ -36,7 +36,7 @@
     "@types/sanitize-html": "^2.16.0",
     "bcrypt": "^6.0.0",
     "cloudinary": "^2.7.0",
-    "compression": "^1.8.1",
+    "compression": "^1.8.2",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
     "crypto-js": "^4.2.0",
